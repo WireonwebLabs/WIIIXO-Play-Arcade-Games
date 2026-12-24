@@ -8,9 +8,9 @@
 
 <p align="center"><img src="https://img.shields.io/badge/Android-APK-brightgreen?style=flat-square" alt="Android APK" /> <img src="https://img.shields.io/github/v/release/WireonwebLabs/WIIIXO-Play-Arcade-Games?style=flat-square&amp;label=version" alt="Latest version" /> <img src="https://img.shields.io/github/downloads/WireonwebLabs/WIIIXO-Play-Arcade-Games/total?style=flat-square" alt="Downloads" /></p>
 
-**WIIIXO** — Play a variety of arcade, action, sports, and puzzle games in one app.
+**WIIIXO** — Играйте в разнообразные аркадные, боевые, спортивные и головоломки в одном приложении.
 
-[**⬇ Download WIIIXO APK**](https://github.com/WireonwebLabs/WIIIXO-Play-Arcade-Games/releases/download/v15/Winzo-v15.apk) · [Все версии](https://github.com/WireonwebLabs/WIIIXO-Play-Arcade-Games/releases) · [Сайт](https://wireonweblabs.netlify.app/app/winzo)
+[**⬇ Скачать WIIIXO APK**](https://github.com/WireonwebLabs/WIIIXO-Play-Arcade-Games/releases/download/v15/Winzo-v15.apk) · [Все версии](https://github.com/WireonwebLabs/WIIIXO-Play-Arcade-Games/releases) · [Сайт](https://wireonweblabs.netlify.app/app/winzo)
 
 <p align="center">
   <img src="assets/banner.webp" width="100%" alt="WIIIXO banner" />
@@ -23,9 +23,9 @@
 
 ## Возможности
 
-- Play different types of games without downloading multiple apps.
-- Choose from a library of web-based games that you can start playing instantly.
-- Play a variety of arcade, action, sports, and puzzle games in one app.
+- Играйте в разные типы игр, не загружая несколько приложений.
+- Выберите из библиотеки веб-игр, в которые вы сможете сразу же начать играть.
+- Играйте в разнообразные аркадные, боевые, спортивные и головоломки в одном приложении.
 
 ## Как установить
 

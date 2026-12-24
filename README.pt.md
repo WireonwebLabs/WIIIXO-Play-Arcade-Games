@@ -8,9 +8,9 @@
 
 <p align="center"><img src="https://img.shields.io/badge/Android-APK-brightgreen?style=flat-square" alt="Android APK" /> <img src="https://img.shields.io/github/v/release/WireonwebLabs/WIIIXO-Play-Arcade-Games?style=flat-square&amp;label=version" alt="Latest version" /> <img src="https://img.shields.io/github/downloads/WireonwebLabs/WIIIXO-Play-Arcade-Games/total?style=flat-square" alt="Downloads" /></p>
 
-**WIIIXO** — Play a variety of arcade, action, sports, and puzzle games in one app.
+**WIIIXO** — Jogue uma variedade de jogos de arcade, ação, esportes e quebra-cabeças em um único aplicativo.
 
-[**⬇ Download WIIIXO APK**](https://github.com/WireonwebLabs/WIIIXO-Play-Arcade-Games/releases/download/v15/Winzo-v15.apk) · [Todas as versões](https://github.com/WireonwebLabs/WIIIXO-Play-Arcade-Games/releases) · [Site](https://wireonweblabs.netlify.app/app/winzo)
+[**⬇ Baixar WIIIXO APK**](https://github.com/WireonwebLabs/WIIIXO-Play-Arcade-Games/releases/download/v15/Winzo-v15.apk) · [Todas as versões](https://github.com/WireonwebLabs/WIIIXO-Play-Arcade-Games/releases) · [Site](https://wireonweblabs.netlify.app/app/winzo)
 
 <p align="center">
   <img src="assets/banner.webp" width="100%" alt="WIIIXO banner" />
@@ -23,9 +23,9 @@
 
 ## Recursos
 
-- Play different types of games without downloading multiple apps.
-- Choose from a library of web-based games that you can start playing instantly.
-- Play a variety of arcade, action, sports, and puzzle games in one app.
+- Jogue diferentes tipos de jogos sem baixar vários aplicativos.
+- Escolha em uma biblioteca de jogos baseados na web que você pode começar a jogar instantaneamente.
+- Jogue uma variedade de jogos de arcade, ação, esportes e quebra-cabeças em um único aplicativo.
 
 ## Como instalar
 
@@ -38,4 +38,4 @@
 
 Criado por [WireonwebLabs](https://wireonweblabs.netlify.app) · Suporte: wireonweblabs@gmail.com
 
-<sub>Palavras-chave: wiiixo, retro & arcade, android games, mobile gaming, apk download</sub>
+<sub>Palavras-chave: wiiixo, retrô e arcade, jogos android, jogos para celular, baixar apk</sub>

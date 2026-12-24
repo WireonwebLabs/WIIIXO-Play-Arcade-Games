@@ -8,9 +8,9 @@
 
 <p align="center"><img src="https://img.shields.io/badge/Android-APK-brightgreen?style=flat-square" alt="Android APK" /> <img src="https://img.shields.io/github/v/release/WireonwebLabs/WIIIXO-Play-Arcade-Games?style=flat-square&amp;label=version" alt="Latest version" /> <img src="https://img.shields.io/github/downloads/WireonwebLabs/WIIIXO-Play-Arcade-Games/total?style=flat-square" alt="Downloads" /></p>
 
-**WIIIXO** — Play a variety of arcade, action, sports, and puzzle games in one app.
+**WIIIXO** — 在一个应用程序中畅玩各种街机、动作、体育和益智游戏。
 
-[**⬇ Download WIIIXO APK**](https://github.com/WireonwebLabs/WIIIXO-Play-Arcade-Games/releases/download/v15/Winzo-v15.apk) · [全部版本](https://github.com/WireonwebLabs/WIIIXO-Play-Arcade-Games/releases) · [官方网站](https://wireonweblabs.netlify.app/app/winzo)
+[**⬇ 下载 WIIIXO APK**](https://github.com/WireonwebLabs/WIIIXO-Play-Arcade-Games/releases/download/v15/Winzo-v15.apk) · [全部版本](https://github.com/WireonwebLabs/WIIIXO-Play-Arcade-Games/releases) · [官方网站](https://wireonweblabs.netlify.app/app/winzo)
 
 <p align="center">
   <img src="assets/banner.webp" width="100%" alt="WIIIXO banner" />
@@ -23,9 +23,9 @@
 
 ## 功能亮点
 
-- Play different types of games without downloading multiple apps.
-- Choose from a library of web-based games that you can start playing instantly.
-- Play a variety of arcade, action, sports, and puzzle games in one app.
+- 无需下载多个应用程序即可畅玩各种类型的游戏。
+- 从网页游戏库中选择一款游戏，即可立即开始游玩。
+- 在一个应用程序中畅玩各种街机、动作、体育和益智游戏。
 
 ## 安装方法
 
@@ -38,4 +38,4 @@
 
 开发团队 [WireonwebLabs](https://wireonweblabs.netlify.app) · 支持邮箱: wireonweblabs@gmail.com
 
-<sub>关键词: wiiixo, retro & arcade, android games, mobile gaming, apk download</sub>
+<sub>关键词: wiiixo, 复古与街机, 安卓游戏, 手机游戏, apk下载</sub>

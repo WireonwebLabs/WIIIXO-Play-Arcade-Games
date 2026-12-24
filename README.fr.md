@@ -8,9 +8,9 @@
 
 <p align="center"><img src="https://img.shields.io/badge/Android-APK-brightgreen?style=flat-square" alt="Android APK" /> <img src="https://img.shields.io/github/v/release/WireonwebLabs/WIIIXO-Play-Arcade-Games?style=flat-square&amp;label=version" alt="Latest version" /> <img src="https://img.shields.io/github/downloads/WireonwebLabs/WIIIXO-Play-Arcade-Games/total?style=flat-square" alt="Downloads" /></p>
 
-**WIIIXO** — Play a variety of arcade, action, sports, and puzzle games in one app.
+**WIIIXO** — Jouez à une variété de jeux d'arcade, d'action, de sport et de réflexion dans une seule application.
 
-[**⬇ Download WIIIXO APK**](https://github.com/WireonwebLabs/WIIIXO-Play-Arcade-Games/releases/download/v15/Winzo-v15.apk) · [Toutes les versions](https://github.com/WireonwebLabs/WIIIXO-Play-Arcade-Games/releases) · [Site web](https://wireonweblabs.netlify.app/app/winzo)
+[**⬇ Télécharger WIIIXO APK**](https://github.com/WireonwebLabs/WIIIXO-Play-Arcade-Games/releases/download/v15/Winzo-v15.apk) · [Toutes les versions](https://github.com/WireonwebLabs/WIIIXO-Play-Arcade-Games/releases) · [Site web](https://wireonweblabs.netlify.app/app/winzo)
 
 <p align="center">
   <img src="assets/banner.webp" width="100%" alt="WIIIXO banner" />
@@ -23,9 +23,9 @@
 
 ## Fonctionnalités
 
-- Play different types of games without downloading multiple apps.
-- Choose from a library of web-based games that you can start playing instantly.
-- Play a variety of arcade, action, sports, and puzzle games in one app.
+- Jouez à différents types de jeux sans télécharger plusieurs applications.
+- Choisissez parmi une bibliothèque de jeux Web auxquels vous pouvez commencer à jouer instantanément.
+- Jouez à une variété de jeux d'arcade, d'action, de sport et de réflexion dans une seule application.
 
 ## Comment installer
 
@@ -38,4 +38,4 @@
 
 Créé par [WireonwebLabs](https://wireonweblabs.netlify.app) · Assistance: wireonweblabs@gmail.com
 
-<sub>Mots-clés: wiiixo, retro & arcade, android games, mobile gaming, apk download</sub>
+<sub>Mots-clés: wiixo, rétro et arcade, jeux Android, jeux mobiles, télécharger l'apk</sub>

@@ -8,9 +8,9 @@
 
 <p align="center"><img src="https://img.shields.io/badge/Android-APK-brightgreen?style=flat-square" alt="Android APK" /> <img src="https://img.shields.io/github/v/release/WireonwebLabs/WIIIXO-Play-Arcade-Games?style=flat-square&amp;label=version" alt="Latest version" /> <img src="https://img.shields.io/github/downloads/WireonwebLabs/WIIIXO-Play-Arcade-Games/total?style=flat-square" alt="Downloads" /></p>
 
-**WIIIXO** — Play a variety of arcade, action, sports, and puzzle games in one app.
+**WIIIXO** — さまざまなアーケード、アクション、スポーツ、パズル ゲームを 1 つのアプリでプレイできます。
 
-[**⬇ Download WIIIXO APK**](https://github.com/WireonwebLabs/WIIIXO-Play-Arcade-Games/releases/download/v15/Winzo-v15.apk) · [すべてのリリース](https://github.com/WireonwebLabs/WIIIXO-Play-Arcade-Games/releases) · [ウェブサイト](https://wireonweblabs.netlify.app/app/winzo)
+[**⬇ WIIIXO APK をダウンロード**](https://github.com/WireonwebLabs/WIIIXO-Play-Arcade-Games/releases/download/v15/Winzo-v15.apk) · [すべてのリリース](https://github.com/WireonwebLabs/WIIIXO-Play-Arcade-Games/releases) · [ウェブサイト](https://wireonweblabs.netlify.app/app/winzo)
 
 <p align="center">
   <img src="assets/banner.webp" width="100%" alt="WIIIXO banner" />
@@ -23,9 +23,9 @@
 
 ## 主な機能
 
-- Play different types of games without downloading multiple apps.
-- Choose from a library of web-based games that you can start playing instantly.
-- Play a variety of arcade, action, sports, and puzzle games in one app.
+- 複数のアプリをダウンロードすることなく、さまざまな種類のゲームをプレイできます。
+- すぐにプレイを開始できる Web ベースのゲームのライブラリから選択します。
+- さまざまなアーケード、アクション、スポーツ、パズル ゲームを 1 つのアプリでプレイできます。
 
 ## インストール方法
 

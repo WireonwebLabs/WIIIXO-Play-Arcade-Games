@@ -8,9 +8,9 @@
 
 <p align="center"><img src="https://img.shields.io/badge/Android-APK-brightgreen?style=flat-square" alt="Android APK" /> <img src="https://img.shields.io/github/v/release/WireonwebLabs/WIIIXO-Play-Arcade-Games?style=flat-square&amp;label=version" alt="Latest version" /> <img src="https://img.shields.io/github/downloads/WireonwebLabs/WIIIXO-Play-Arcade-Games/total?style=flat-square" alt="Downloads" /></p>
 
-**WIIIXO** — Play a variety of arcade, action, sports, and puzzle games in one app.
+**WIIIXO** — Gioca a una varietà di giochi arcade, d'azione, sportivi e puzzle in un'unica app.
 
-[**⬇ Download WIIIXO APK**](https://github.com/WireonwebLabs/WIIIXO-Play-Arcade-Games/releases/download/v15/Winzo-v15.apk) · [Tutte le versioni](https://github.com/WireonwebLabs/WIIIXO-Play-Arcade-Games/releases) · [Sito web](https://wireonweblabs.netlify.app/app/winzo)
+[**⬇ Scarica WIIIXO APK**](https://github.com/WireonwebLabs/WIIIXO-Play-Arcade-Games/releases/download/v15/Winzo-v15.apk) · [Tutte le versioni](https://github.com/WireonwebLabs/WIIIXO-Play-Arcade-Games/releases) · [Sito web](https://wireonweblabs.netlify.app/app/winzo)
 
 <p align="center">
   <img src="assets/banner.webp" width="100%" alt="WIIIXO banner" />
@@ -23,9 +23,9 @@
 
 ## Funzionalità
 
-- Play different types of games without downloading multiple apps.
-- Choose from a library of web-based games that you can start playing instantly.
-- Play a variety of arcade, action, sports, and puzzle games in one app.
+- Gioca a diversi tipi di giochi senza scaricare più app.
+- Scegli da una libreria di giochi basati sul Web a cui puoi iniziare a giocare immediatamente.
+- Gioca a una varietà di giochi arcade, d'azione, sportivi e puzzle in un'unica app.
 
 ## Come installare
 
@@ -38,4 +38,4 @@
 
 Creato da [WireonwebLabs](https://wireonweblabs.netlify.app) · Supporto: wireonweblabs@gmail.com
 
-<sub>Parole chiave: wiiixo, retro & arcade, android games, mobile gaming, apk download</sub>
+<sub>Parole chiave: wiiiixo, retrò e arcade, giochi Android, giochi mobili, scaricare l'apk</sub>
